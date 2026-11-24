@@ -17,6 +17,9 @@ jobs:
       - name: Build Mod
         run: hemtt build
 
+      - name: Lint Configs
+        run: python tools/config_lint.py
+
       - name: Rename build folder
         run: mv .hemttout/build .hemttout/@synixe_armoury
 
