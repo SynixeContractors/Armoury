@@ -50,3 +50,9 @@ class CLASS(100Rnd_58x42_EPR): CLASS(100Rnd_58x42_Ball) {
     displayNameShort = "EPR TE4";
     descriptionShort = "5.8x42mm EPR Tracer Every 4";
 };
+class CLASS(100Rnd_58x42_AP): CLASS(100Rnd_58x42_Ball) {
+    ammo = QCLASS(58x42_AP);
+    displayName = "5.8mm 100Rnd [TE4] (AP)";
+    displayNameShort = "AP TE4";
+    descriptionShort = "5.8x42mm AP Tracer Every 4";
+};

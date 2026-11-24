@@ -84,6 +84,12 @@ class CLASS(100Rnd_65x39_EPR_MX_LSW_Sand): CLASS(100Rnd_65x39_Ball_MX_LSW_Sand) 
     displayNameShort = "EPR TE4";
     descriptionShort = "6.5x39mm EPR Tracer Every 4";
 };
+class CLASS(100Rnd_65x39_AP_MX_LSW_Sand): CLASS(100Rnd_65x39_EPR_MX_LSW_Sand) {
+    ammo = QCLASS(65x39_AP);
+    displayName = "6.5mm 100Rnd MX LSW Sand [TE4] (AP)";
+    displayNameShort = "AP TE4";
+    descriptionShort = "6.5x39mm AP Tracer Every 4";
+};
 
 // 6.5x39mm (MX, MG Black)
 class CLASS(100Rnd_65x39_Ball_MX_LSW_Black): CLASS(100Rnd_65x39_Ball_MX_LSW_Sand) {
@@ -98,6 +104,10 @@ class CLASS(100Rnd_65x39_EPR_MX_LSW_Black): CLASS(100Rnd_65x39_EPR_MX_LSW_Sand) 
     MACRO_65_MAGAZINE_MX_LSW_Black;
     displayName = "6.5mm 100Rnd MX LSW Black [TE4] (EPR)";
 };
+class CLASS(100Rnd_65x39_AP_MX_LSW_Black): CLASS(100Rnd_65x39_AP_MX_LSW_Sand) {
+    MACRO_65_MAGAZINE_MX_LSW_Black;
+    displayName = "6.5mm 100Rnd MX LSW Black [TE4] (AP)";
+};
 
 // 6.5x39mm (MX, MG Khaki)
 class CLASS(100Rnd_65x39_Ball_MX_LSW_Khaki): CLASS(100Rnd_65x39_Ball_MX_LSW_Sand) {
@@ -111,6 +121,10 @@ class CLASS(100Rnd_65x39_Ball_Tracer_MX_LSW_Khaki): CLASS(100Rnd_65x39_Ball_Trac
 class CLASS(100Rnd_65x39_EPR_MX_LSW_Khaki): CLASS(100Rnd_65x39_EPR_MX_LSW_Sand) {
     MACRO_65_MAGAZINE_MX_LSW_Khaki;
     displayName = "6.5mm 100Rnd MX LSW Khaki [TE4] (EPR)";
+};
+class CLASS(100Rnd_65x39_AP_MX_LSW_Khaki): CLASS(100Rnd_65x39_AP_MX_LSW_Sand) {
+    MACRO_65_MAGAZINE_MX_LSW_Khaki;
+    displayName = "6.5mm 100Rnd MX LSW Khaki [TE4] (AP)";
 };
 
 // 6.5x39mm (GROT/MSBS)
@@ -191,6 +205,12 @@ class CLASS(200Rnd_65x39_EPR_Belt): CLASS(200Rnd_65x39_Ball_Belt) {
     displayName = "6.5mm 200Rnd Belt [TE4] (EPR)";
     displayNameShort = "EPR TE4";
     descriptionShort = "6.5x39mm EPR Tracer Every 4";
+};
+class CLASS(200Rnd_65x39_AP_Belt): CLASS(200Rnd_65x39_Ball_Belt) {
+    ammo = QCLASS(65x39_AP);
+    displayName = "6.5mm 200Rnd Belt [TE4] (AP)";
+    displayNameShort = "AP TE4";
+    descriptionShort = "6.5x39mm AP Tracer Every 4";
 };
 
 // 6.5x39mm DMR

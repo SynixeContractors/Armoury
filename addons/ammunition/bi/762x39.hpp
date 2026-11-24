@@ -99,6 +99,12 @@ class CLASS(75Rnd_762x39_EPR_Drum): CLASS(75Rnd_762x39_Ball_Drum) {
     displayNameShort = "EPR TE4";
     descriptionShort = "7.62x39mm EPR Tracer Every 4";
 };
+class CLASS(75Rnd_762x39_AP_Drum): CLASS(75Rnd_762x39_Ball_Drum) {
+    ammo = QCLASS(762x39_AP);
+    displayName = "7.62mm 75Rnd Plastic Drum [TE4] (AP)";
+    displayNameShort = "AP TE4";
+    descriptionShort = "7.62x39mm AP Tracer Every 4";
+};
 
 // 7.62x39mm (Drum) Metal
 class CLASS(75Rnd_762x39_Ball_Drum_Metal): 75Rnd_762x39_Mag_F {
@@ -121,4 +127,10 @@ class CLASS(75Rnd_762x39_EPR_Drum_Metal): CLASS(75Rnd_762x39_Ball_Drum_Metal) {
     displayName = "7.62mm 75Rnd Metal Drum [TE4] (EPR)";
     displayNameShort = "EPR TE4";
     descriptionShort = "7.62x39mm EPR Tracer Every 4";
+};
+class CLASS(75Rnd_762x39_AP_Drum_Metal): CLASS(75Rnd_762x39_Ball_Drum_Metal) {
+    ammo = QCLASS(762x39_AP);
+    displayName = "7.62mm 75Rnd Metal Drum [TE4] (AP)";
+    displayNameShort = "AP TE4";
+    descriptionShort = "7.62x39mm AP Tracer Every 4";
 };
