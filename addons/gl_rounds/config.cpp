@@ -6,7 +6,7 @@ class CfgPatches {
         units[] = {};
         weapons[] = {};
         requiredVersion = REQUIRED_VERSION;
-        requiredAddons[] = {"synixe_armoury_main"};
+        requiredAddons[] = {"synixe_armoury_main", "ace_grenades"};
         author = ECSTRING(main,Author);
         authors[] = {"Brett"};
         url = ECSTRING(main,URL);

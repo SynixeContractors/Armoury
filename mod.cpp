@@ -7,6 +7,6 @@ logo = "synixe_armoury_ca.paa";
 logoOver = "synixe_armoury_ca.paa";
 tooltip = "Synixe Armoury";
 tooltipOwned = "Synixe Armoury Owned";
-overview = "Overhaul and content mod providing quality of life changes for Synixe Incorporated modpack as well as some new content for Synixe Armoury and its members";
+overview = "Overhaul and content mod providing quality of life changes for Synixe Contractors modpack as well as some new content for Synixe Armoury and its members";
 author = "Synixe Contractors & Theseus Incorporated";
 overviewPicture = "synixe_armoury_ca.paa";
