@@ -8,7 +8,8 @@ class CfgPatches {
         requiredVersion = REQUIRED_VERSION;
         requiredAddons[] = {
             "synixe_armoury_main",
-            "ace_ballistics"
+            "synixe_armoury_ammunition",
+            "ace_ballistics",
         };
         skipWhenMissingDependencies = 1;
         author = ECSTRING(main,Author);
@@ -20,3 +21,4 @@ class CfgPatches {
 
 #include "CfgAmmo.hpp"
 #include "CfgMagazines.hpp"
+#include "CfgMagazineWells.hpp"
