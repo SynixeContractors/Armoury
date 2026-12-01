@@ -27,7 +27,6 @@ jobs:
         run: hemtt build
 
       - name: Lint Configs
-        if: hashFiles('tools/config_lint.py') != ''
         run: python3 tools/config_lint.py
 
       - name: Rename build folder

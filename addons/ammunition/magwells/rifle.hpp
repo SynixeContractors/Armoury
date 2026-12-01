@@ -103,7 +103,8 @@ class CBA_580x42_TYPE95_XL {
     ADDON[] = {
         QCLASS(100Rnd_58x42_Ball),
         QCLASS(100Rnd_58x42_Ball_Tracer),
-        QCLASS(100Rnd_58x42_EPR)
+        QCLASS(100Rnd_58x42_EPR),
+        QCLASS(100Rnd_58x42_AP)
     };
 };
 // this is because Aegis is kinda annoying with base weapons not being inherited for NCAR15
@@ -119,7 +120,8 @@ class CTAR_580x42_Large {
     ADDON[] = {
         QCLASS(100Rnd_58x42_Ball),
         QCLASS(100Rnd_58x42_Ball_Tracer),
-        QCLASS(100Rnd_58x42_EPR)
+        QCLASS(100Rnd_58x42_EPR),
+        QCLASS(100Rnd_58x42_AP)
     };
 };
 
@@ -189,12 +191,15 @@ class CBA_65x39_MX_XL {
         QCLASS(100Rnd_65x39_Ball_MX_LSW_Sand),
         QCLASS(100Rnd_65x39_Ball_Tracer_MX_LSW_Sand),
         QCLASS(100Rnd_65x39_EPR_MX_LSW_Sand),
+        QCLASS(100Rnd_65x39_AP_MX_LSW_Sand),
         QCLASS(100Rnd_65x39_Ball_MX_LSW_Black),
         QCLASS(100Rnd_65x39_Ball_Tracer_MX_LSW_Black),
         QCLASS(100Rnd_65x39_EPR_MX_LSW_Black),
+        QCLASS(100Rnd_65x39_AP_MX_LSW_Black),
         QCLASS(100Rnd_65x39_Ball_MX_LSW_Khaki),
         QCLASS(100Rnd_65x39_Ball_Tracer_MX_LSW_Khaki),
-        QCLASS(100Rnd_65x39_EPR_MX_LSW_Khaki)
+        QCLASS(100Rnd_65x39_EPR_MX_LSW_Khaki),
+        QCLASS(100Rnd_65x39_AP_MX_LSW_Khaki)
     };
 };
 
@@ -211,7 +216,8 @@ class CBA_65x39_Mk200 {
     ADDON[] = {
         QCLASS(200Rnd_65x39_Ball_Belt),
         QCLASS(200Rnd_65x39_Ball_Tracer_Belt),
-        QCLASS(200Rnd_65x39_EPR_Belt)
+        QCLASS(200Rnd_65x39_EPR_Belt),
+        QCLASS(200Rnd_65x39_AP_Belt)
     };
 };
 
@@ -245,9 +251,11 @@ class CBA_762x39_RPK {
         QCLASS(75Rnd_762x39_Ball_Drum),
         QCLASS(75Rnd_762x39_Ball_Tracer_Drum),
         QCLASS(75Rnd_762x39_EPR_Drum),
+        QCLASS(75Rnd_762x39_AP_Drum),
         QCLASS(75Rnd_762x39_Ball_Drum_Metal),
         QCLASS(75Rnd_762x39_Ball_Tracer_Drum_Metal),
-        QCLASS(75Rnd_762x39_EPR_Drum_Metal)
+        QCLASS(75Rnd_762x39_EPR_Drum_Metal),
+        QCLASS(75Rnd_762x39_AP_Drum_Metal)
     };
 };
 
