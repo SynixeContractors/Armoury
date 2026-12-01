@@ -5,23 +5,36 @@ on:
     branches: [main]
   pull_request:
     branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+permissions:
+  contents: read
 
 jobs:
   build:
-    runs-on: windows-latest
+    runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
+
       - name: Setup HEMTT
         uses: arma-actions/hemtt@v1
 
-      - name: Build Mod
+      - name: Build
         run: hemtt build
+
+      - name: Lint Configs
+        if: hashFiles('tools/config_lint.py') != ''
+        run: python3 tools/config_lint.py
 
       - name: Rename build folder
         run: mv .hemttout/build .hemttout/@synixe_armoury
 
       - name: Upload
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: synixe_armoury.zip
           path: .hemttout/@*
